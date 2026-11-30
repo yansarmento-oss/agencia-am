@@ -6,6 +6,13 @@ Configuração do radar semanal de notícias. Lida pela skill `skills/AM_radar_n
 - **Frequência:** semanal, domingo às 17h (horário de Brasília)
 - **Janela de busca:** últimos 7 dias (notícias) + próximos 30 dias (calendário)
 - **Entrega:** relatório no chat/log da routine (sem escrita no Notion)
+- **Assinatura padrão (legendas):**
+  ```
+  Dr. Thiago Brandão
+  Dor e Performance
+  CRM-BA: 52.426
+  ⚠️ Esse conteúdo é informativo e não substitui uma consulta com um médico especialista.
+  ```
 - **Perfil V1 no Notion:** ainda não cadastrado no DB Clientes. Quando entrar, colar o link aqui e a skill passa a usar tom, hooks e CTAs do perfil.
 
 ## Quem é
