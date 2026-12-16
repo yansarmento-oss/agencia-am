@@ -13,6 +13,8 @@ Configuração do radar semanal de notícias. Lida pela skill `skills/AM_radar_n
   CRM-BA: 52.426
   ⚠️ Esse conteúdo é informativo e não substitui uma consulta com um médico especialista.
   ```
+- **Formato de segunda (desde dez/2026):** Reel espontâneo, com humor, para furar a bolha. Tela dividida: de um lado um meme, trend ou vídeo viral; do outro, o Thiago comenta com crítica construtiva puxada para a área dele (emagrecimento, corrida, lifestyle, dor). Em cada pauta, sugerir o "vídeo âncora" possível para a tela dividida (trend, meme, trecho de telejornal) e o link do original quando houver. Pautas que não rendem react continuam valendo para os outros dias.
+- **Série métricas de corrida:** o Thiago também quer explicar números de relógio (VO2 máx, limiar de lactato, tendência de condicionamento) e o que eles significam para a saúde no dia a dia. Estudos sobre esses marcadores ganham bônus de aderência.
 - **Perfil V1 no Notion:** ainda não cadastrado no DB Clientes. Quando entrar, colar o link aqui e a skill passa a usar tom, hooks e CTAs do perfil.
 
 ## Quem é
@@ -95,4 +97,5 @@ Eixo com pouca notícia semanal. Checar: portal do CFM (resoluções e pareceres
 - **Nomes comerciais** (Mounjaro, Wegovy, Ozempic etc.): nunca no hook nem na capa. No roteiro e na legenda, preferir o princípio ativo; o nome comercial só aparece quando necessário para o público entender, em tom neutro.
 - **Regenerativa:** muitas terapias (exossomos, células-tronco fora de protocolo, peptídeos como BPC-157) têm restrição regulatória ou evidência fraca no Brasil. Abordar pelo ângulo "o que a ciência sabe hoje" e sinalizar o status regulatório.
 - **Estudo em animal ou in vitro:** marcar como tal. Preprint: marcar como "ainda não revisado por pares".
+- **React e humor:** a crítica é à ideia, nunca à pessoa do vídeo. Sem comentar corpo, peso ou saúde de quem aparece, sem ridicularizar paciente ou outra profissão. Preferir o Remix do Instagram (mantém crédito e reduz risco de direito autoral); se baixar o original, creditar o @ na tela e na legenda.
 - **Famosos:** usar como gancho de contexto, sem diagnosticar ou especular sobre a saúde de ninguém.
