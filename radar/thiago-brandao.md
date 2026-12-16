@@ -3,7 +3,7 @@
 Configuração do radar semanal de notícias. Lida pela skill `skills/AM_radar_noticias.md`.
 
 - **Slug:** `thiago-brandao`
-- **Frequência:** semanal, domingo às 17h (horário de Brasília)
+- **Frequência:** semanal, domingo às 17h (horário de Brasília). **Routine pausada em 16/12/2026 a pedido do Yan.**
 - **Janela de busca:** últimos 7 dias (notícias) + próximos 30 dias (calendário)
 - **Entrega:** relatório no chat/log da routine (sem escrita no Notion)
 - **Assinatura padrão (legendas):**
@@ -13,7 +13,7 @@ Configuração do radar semanal de notícias. Lida pela skill `skills/AM_radar_n
   CRM-BA: 52.426
   ⚠️ Esse conteúdo é informativo e não substitui uma consulta com um médico especialista.
   ```
-- **Formato de segunda (desde dez/2026):** Reel espontâneo, com humor, para furar a bolha. Tela dividida: de um lado um meme, trend ou vídeo viral; do outro, o Thiago comenta com crítica construtiva puxada para a área dele (emagrecimento, corrida, lifestyle, dor). Em cada pauta, sugerir o "vídeo âncora" possível para a tela dividida (trend, meme, trecho de telejornal) e o link do original quando houver. Pautas que não rendem react continuam valendo para os outros dias.
+- **Formato de segunda (desde dez/2026):** humor com saúde em primeiro lugar, pouca informação técnica (sem citar estudo ou número na fala; referência só na legenda, se houver). Reel espontâneo, com humor, para furar a bolha. Tela dividida: de um lado um meme, trend ou vídeo viral; do outro, o Thiago comenta com crítica construtiva puxada para a área dele (emagrecimento, corrida, lifestyle, dor). Em cada pauta, sugerir o "vídeo âncora" possível para a tela dividida (trend, meme, trecho de telejornal) e o link do original quando houver. Pautas que não rendem react continuam valendo para os outros dias.
 - **Série métricas de corrida:** o Thiago também quer explicar números de relógio (VO2 máx, limiar de lactato, tendência de condicionamento) e o que eles significam para a saúde no dia a dia. Estudos sobre esses marcadores ganham bônus de aderência.
 - **Perfil V1 no Notion:** ainda não cadastrado no DB Clientes. Quando entrar, colar o link aqui e a skill passa a usar tom, hooks e CTAs do perfil.
 
